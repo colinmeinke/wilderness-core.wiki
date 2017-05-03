@@ -4,6 +4,4 @@
 
 ### Animation props
 
-### Style props
-
 ### Manipulation props
